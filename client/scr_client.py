@@ -49,4 +49,6 @@ class SRClient:
             self.sock.close()
         
         self.connected = False
+        print("Connection closed")
+        
         
